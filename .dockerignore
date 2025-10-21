@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.db
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+pip-wheel-metadata/
+
+# Dependency caches
+*.egg-info/
+.eggs/
+dist/
+build/
+wheels/
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dll
+
+# Mac / system files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# VS Code / IDE files
+.vscode/
+.idea/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+
+# Misc
+tests/
+docs/
+examples/
